@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Removed to prevent version mismatch crash. Let the library handle it. -->
+</resources>
