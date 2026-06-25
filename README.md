@@ -70,6 +70,8 @@ cd Citrus
 ## 📱 Screenshot
 
 <img width="1500" height="1125" alt="Hand and iPhone 16 Pro" src="https://github.com/user-attachments/assets/593ce9c2-4f0c-497a-b1d3-682099fb7f2b" />
+<img width="1500" height="1153" alt="Hand and iPhone 16 Pro (1)" src="https://github.com/user-attachments/assets/c4f0a84e-d209-427a-abac-980dbfc7b703" />
+
 
 
 ---
