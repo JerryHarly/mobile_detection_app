@@ -69,7 +69,8 @@ cd Citrus
 
 ## 📱 Screenshot
 
-> *(Tambahkan screenshot aplikasi di sini)*
+<img width="1500" height="1125" alt="Hand and iPhone 16 Pro" src="https://github.com/user-attachments/assets/593ce9c2-4f0c-497a-b1d3-682099fb7f2b" />
+
 
 ---
 
